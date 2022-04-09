@@ -1,0 +1,30 @@
+<!--pages/search/search.wxml-->
+<view class="search">
+    <view class="top">
+      <view class="topsearch">
+        <view class="frame">
+          <view class="itemView">
+              <input class="input" name="userName" placeholder="请输入商品"bindinput ="userNameInput"/>
+          </view>
+          <view class="viewName" style="background-color:#fbf9fe">
+
+          </view>
+        </view >
+        <text bindtap="search">搜索</text>
+    </view>
+  </view>
+</view>
+
+<view class="pros">
+    <view class="proItem" wx:for="{{proData}}" wx:key="*this" bindtap="toProDetail" data-id="{{item.id}}">
+      <image src="{{'http://127.0.0.1:8080/img/'+item.image.imageurl}}"></image>
+      <view class="proInfo">
+        <view>
+          <view class="proname">{{item.proname}}</view>
+          <view class="proprice">价格：{{item.proprice}}</view>
+          <view class="proexplain">{{item.proexplain}}</view>
+        </view>
+        <view class="proBtn">预约</view>
+      </view>
+    </view>
+</view>

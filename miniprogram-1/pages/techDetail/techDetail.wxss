@@ -1,0 +1,142 @@
+/* pages/techDetail/techDetail.wxss */
+.top image{
+    width: 100rpx;
+    height: 100rpx;
+    border-radius: 50%;
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20rpx;
+    margin-top: 40rpx;
+    align-items: center;
+}
+.nickName{
+    font-weight: bold;
+    font-size: 40rpx;
+}
+.fontstyle{
+    color: #999;
+    font-size: 26rpx;
+    margin-top: 10rpx;
+}
+ .techexplain{
+   margin-left: 20rpx;
+ }
+
+ 
+.bustag{
+  border-bottom: 2px solid gray;
+  font-weight: bold;
+  font-size: 30rpx;
+  margin-top: 40rpx;
+  margin-left: 10rpx;
+  margin-right: 10rpx;
+}
+
+.busName{
+  font-size: 38rpx;
+  font-weight: bold;
+  margin-bottom: 100rpx;
+}
+.busNamecolor{
+  color: rgb(51, 39, 39);
+}
+
+.businfo{
+  margin-top: 5rpx;
+  border: 5rpx solid #faca82;
+  border-radius: 10rpx;
+  padding: 10rpx;
+  margin-left: 10rpx;
+  margin-right: 10rpx;
+  font-size: 25rpx;
+  
+}
+.bus{
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20rpx;
+  margin-top: 10rpx;
+  align-items: center;
+}
+.addr{
+  margin-left: 20rpx;
+}
+
+.projectTag{
+  border-bottom: 2px solid gray;
+  font-size: 30rpx;
+  font-weight: bold;
+  margin-top: 40rpx;
+  margin-left: 10rpx;
+  margin-right: 10rpx;
+}
+
+.proItem{
+    display: flex;
+    padding: 0 20rpx;
+    margin-top: 20rpx;   
+}
+.color{
+  color: gray;
+  font-size: 30rpx;
+}
+  .proItem image{
+    height: 160rpx;
+  }
+  .proexplain{
+    width: 300rpx;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #999;
+    font-size: 26rpx;
+    margin-top: 20rpx;
+  }
+  .proInfo{
+    margin-left: 20rpx;
+    display: flex;
+    justify-content: space-between;
+  }
+  .proname{
+  font-weight: bold;
+  width: 300rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  }
+  .proprice{
+    font-weight: bold;
+    color: orange;
+    margin-top: 20rpx;
+  }
+  .proBtn{
+    background-color: rgba(255, 0, 0, 0.726);
+    border-radius: 50%;
+    width: 100rpx;
+    height: 100rpx;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    line-height: 100rpx;
+  }
+  .iconImage{
+    width: 40rpx;
+    height: 40rpx;
+}
+.calliconImage{
+  width: 100rpx;
+  height: 100rpx;
+}
+
+
+
+.projects{
+  
+  margin-top: 20rpx;
+  border: 5rpx solid #faca82;
+  border-radius: 10rpx;
+      padding: 10rpx;
+      margin-left: 10rpx;
+    margin-right: 10rpx;
+}

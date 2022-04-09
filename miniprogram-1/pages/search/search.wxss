@@ -1,0 +1,79 @@
+/* pages/search/search.wxss */
+.proItem{
+    display: flex;
+    padding: 0 20rpx;
+    margin-top: 40rpx;
+  }
+  
+  .proItem image{
+    height: 160rpx;
+   
+  }
+  
+  .proexplain{
+    width: 300rpx;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: #999;
+    font-size: 36rpx;
+    margin-top: 20rpx;
+  }
+  
+  .proInfo{
+    margin-left: 20rpx;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .proname{
+    font-weight: bold;
+    width: 300rpx;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .proprice{
+    font-weight: bold;
+    color: orange;
+    margin-top: 20rpx;
+  }
+  
+  .proBtn{
+    background-color: rgb(151, 106, 65);
+    border-radius: 50%;
+    width: 100rpx;
+    height: 100rpx;
+    font-weight: bold;
+    text-align: center;
+    color: #fff;
+    line-height: 100rpx;
+  }
+  
+  .isData{
+    text-align: center;
+    color: #999;
+    padding: 40rpx 0;
+  }
+  
+  .top {
+    width: 100%;
+    background-color: #f7f7f7;
+  }
+   
+  .topsearch {
+    width: 90%;
+    margin-left: 5%;
+    display: flex;
+    padding: 2% 0;
+    align-items: center;
+  }
+   
+  .frame {
+    background-color: white;
+    width: 75%;
+    border-radius: 20rpx;
+    padding: 0 3%;
+    margin-right: 40rpx;
+  }

@@ -1,0 +1,32 @@
+<!--第一部分 个人信息-->
+<view class="top">
+    <view class="userInfo">
+        <view class="nickName">{{userInfo.nickName}}</view>
+        <view class="fontcolor">
+            <text class="register" bindtap="toRegister">注册账号</text>
+            <text class="login" bindtap="toLogin" style="margin-left: 16rpx;">立即登录</text>
+        </view>
+    </view>
+    <image src="{{userInfo.avatarUrl}}"></image>
+</view>
+
+<!--第二部分 订单-->
+<view class="nav">
+    <view class="{{currentIndex == index ? 'navTab' : ''}}" wx:for="{{navTabData}}" wx:key="*this" data-inx="{{index}}" bindtap="getOrderData">
+        {{item}}
+    </view>
+</view>
+
+<!--第三部分 展示订单-->
+<view class="order">
+    <view class="orderItem" wx:for="{{orderData}}" wx:key="*this">
+        <image src="{{'http://127.0.0.1:8080/img/' + item.project.image.imageurl}}"></image>
+        <view class="orderInfo">
+            <view style="color: orange; ">{{item.proname}}</view>
+            <view style="color: purple;">{{item.project.business.busname}}</view>
+            <view style="color: red;">价格:{{item.project.proprice}}元</view>
+            <view style="color: green;">{{item.project.business.servertime}}</view>
+        </view>
+        
+    </view>
+</view>

@@ -1,0 +1,50 @@
+<scroll-view scroll-y="true" style="height: 100%;" bindscrolltolower="lower">
+  <!--第一部分轮播图-->
+  <swiper indicator-dots="{{true}}"
+          autoplay="{{true}}" interval="{{5000}}" duration="{{500}}">
+          <block wx:for="{{bannerData}}" wx:key="*this">
+            <swiper-item>
+              <image src="{{'http://127.0.0.1:8080/img/' + item.imageurl}}"></image>
+            </swiper-item>
+          </block>
+        </swiper>
+
+  <!--第二部分导航栏-->
+  <view class="nav">
+    <view class="navItem" wx:for="{{navData}}" wx:key="*this">
+      <view class="{{currentIndex == index?'navTab':' '}}" bindtap="lower" data-id="{{index}}" data-name="{{item.imagetitle}}">
+        <image src="{{'http://127.0.0.1:8080/img/' + item.imageurl}}"></image>
+        <view>{{item.imagetitle}}</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 第三部分搜索栏 -->
+   <view >  
+    <view class="search" bindtap="toSearch">  
+        <text>搜索</text>
+      </view>
+  </view>
+
+  <!--第四部分项目详情展示-->
+  <view class="pros">
+    <view class="proItem" wx:for="{{proData}}" wx:key="*this" bindtap="toProDetail" data-id="{{item.id}}">
+      <image src="{{'http://127.0.0.1:8080/img/' + item.image.imageurl}}"></image>
+      <view class="proInfo">
+        <view>
+          <view class="proname">{{item.proname}}</view>
+          <view class="proprice">价格:{{item.proprice}}</view>
+          <view class="proexplain">{{item.proexplain}}</view>
+        </view>
+        <view class="proBtn">
+          预约
+        </view>
+      </view>
+    </view>
+
+    <view class="isData">
+      <view wx:if="{{isData}}">正在加载数据</view>
+      <view wx:else>已经到底了</view>
+    </view>
+  </view>
+</scroll-view>

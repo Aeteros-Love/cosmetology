@@ -1,0 +1,8 @@
+<!--pages/technician/technician.wxml-->
+<view class="tec">
+    <view class="tecInfo" wx:for="{{tecData}}" bindtap="toTechDetail" data-id="{{item.id}}"  wx:key="*this">
+        <image src="{{'http://127.0.0.1:8080/img/' + item.imageurl}}"></image>
+        <view style="font-weight: bold;">{{item.techname}}</view>
+        <view style="color: #999;">{{item.techexplain}}</view>
+    </view>
+</view>

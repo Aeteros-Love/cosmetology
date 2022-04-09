@@ -1,0 +1,72 @@
+/* pages/order/order.wxss */
+image{
+    width: 100%;
+}
+
+.busInfo{
+    padding: 0 20rpx;
+    margin-top: 30rpx;
+    font-weight: bold;
+}
+
+.bcolor{
+    color: orange;
+}
+
+.mt{
+    margin-top: 15rpx;
+}
+
+.iconImage{
+    width: 50rpx;
+    height: 50rpx;
+}
+
+.section{
+    display: flex;
+    align-items: center;
+}
+
+.dateAndTime{
+    margin-top: 40rpx;
+    padding: 0 20rpx;
+    display: flex;
+    justify-content:space-between;
+}
+
+picker{
+    border: 1px solid #999;
+    margin-left: 10rpx;
+    padding: 5rpx 10rpx;
+    border-radius: 10rpx;
+    width: 200rpx;
+}
+
+.orderForm input{
+    border: 1px solid #999;
+    padding: 5rpx 10rpx;
+    margin-top: 10rpx;
+    border-radius: 10rpx;
+}
+
+.orderForm{
+    padding: 0 40rpx;
+    margin-top: 40rpx;
+}
+
+.orderFont{
+    font-weight: bold;
+    font-size: 36rpx;
+}
+
+.formItem{
+    margin-top: 15rpx;
+}
+
+.btn{
+    width: 80%;
+    background-color: orange;
+    font-weight: bold;
+    color: #fff;
+    margin: 30rpx 0 150rpx;
+}

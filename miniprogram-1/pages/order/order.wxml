@@ -1,0 +1,57 @@
+<!--第一部分 图片-->
+<image src="{{'http://127.0.0.1:8080/img/' + busInfo.image.imageurl}}"></image>
+
+<!--第二部分 商家基本信息-->
+<view class="busInfo">
+    <view class="mt">商家名称:
+        <text class="bcolor">{{busInfo.business.busname}}</text>
+    </view>
+    <view class="mt">项目名称:
+        <text class="bcolor">{{busInfo.proname}}</text>
+    </view>
+    <view class="mt">服务时间:
+        <text class="bcolor">{{busInfo.business.servertime}}</text>
+    </view>
+</view>
+
+<!--第三部分 时间和日期-->
+<view class="dateAndTime">
+    <!--日期-->
+    <view class="section">
+        <image class="iconImage" src="/img/date.png"></image>
+        <picker mode="date" value="{{date}}" start="2021-09-01" end="2099-09-01" bindchange="bindDateChange">
+        <view class="picker">
+            {{date}}
+        </view>
+        </picker>
+    </view>
+
+    <!--时间-->
+    <view class="section">
+        <image class="iconImage" src="/img/time.png"></image>
+        <picker mode="time" value="{{time}}" start="06:01" end="24:01" bindchange="bindTimeChange">
+            <view class="picker">
+                {{time}}
+            </view>
+        </picker>
+    </view>
+</view>
+
+<!--第四部分 表单-->
+<view class="orderForm">
+    <form catchsubmit="formSubmit">
+        <view class="formItem">
+            <view class="orderFont">预约宾客的姓名:</view>
+            <input type="text" name="username" placeholder="请输入宾客的姓名"/>
+        </view>
+        <view class="formItem">
+            <view class="orderFont">预约宾客的电话:</view>
+            <input type="text" name="phone" placeholder="请输入宾客的电话"/>
+        </view>
+        <view class="formItem">
+            <view class="orderFont">备注信息:</view>
+            <input type="text" name="information" placeholder="请输入备注的信息"/>
+        </view>
+        <button class="btn" formType="submit">确认预定</button>
+    </form>
+</view>

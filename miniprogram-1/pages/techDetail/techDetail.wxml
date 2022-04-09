@@ -1,0 +1,48 @@
+<!--pages/techDetail/techDetail.wxml-->
+<!--第一部分：个人信息-->
+<view class="top">
+    <view class="userInfo">
+        <view class="nickName">{{techInfo.techname}}</view>
+    </view>
+    <image src="{{'http://127.0.0.1:8080/img/'+techInfo.imageurl}}"></image>
+</view>
+<view class="techexplain">
+    {{techInfo.techexplain}}
+</view>
+<!--第二部分：关联商家-->
+<view>
+    <view class="bustag">所属商家信息</view>
+    <view class="busInfo">
+        <view class="bus">
+            <view>
+                <view> <!--商家店面-->
+                    <text class="busName"> <text class="busNamecolor">{{businessInfo.busname}}</text></text>
+                </view>
+                <view> <!--服务时间-->
+                    <image class="iconImage" src="/img/stime.png"></image> <text class="color">{{businessInfo.servertime}}</text>
+                </view>
+                <view capture-bind:tap="gohere" ><!--商家地址 ,点击可在腾讯地图上显示--> 
+            <image class="iconImage" src="/img/addr.png"></image> <text class="color">{{businessInfo.busaddress}}</text>
+                </view>
+            </view>
+            <view catchtap='tels' data-current="4">     <!--联系电话，点击可模拟拨打电话-->
+                <image class="calliconImage" src="/img/tell.png"></image>
+            </view>
+        </view>
+        
+    </view>
+</view>
+<!--第三部分：支持项目-->
+<view class="projectTag">支持服务项目</view>
+    <view class="projects"> 
+    <view class="proItem" wx:for="{{projectData}}" wx:key="*this" bindtap="toProDetail" data-id="{{item.id}}">
+        <image src="{{'http://127.0.0.1:8080/img/'+item.image.imageurl}}"></image>
+        <view class="proInfo">
+            <view>
+                <view class="proname">{{item.proname}}</view>
+                <view class="proprice">价格：{{item.proprice}}</view>
+                <view class="proexplain">{{item.proexplain}}</view>
+            </view>
+        </view>
+    </view>
+</view>
